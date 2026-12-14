@@ -1,97 +1,90 @@
-<div align="center">
+# gohide for Windows
 
-# gohide
+**Hide selected apps without closing them.** Choose Discord and Steam, then press `Ctrl+Alt+H`. Your editor stays on screen. Press `Ctrl+Alt+Shift+H` to bring them back.
 
-**Hide app windows, taskbar buttons and system-tray icons with one hotkey — then restore them exactly as they were.**
+gohide is a boss key for Windows 10 and 11. Hide windows, taskbar buttons and supported system tray icons together, or [keep your notes open during a screen share](#keep-notes-out-of-a-recording-or-screen-share).
 
-A boss key / focus & privacy tool for Windows 10 & 11 (x64 / ARM64). Free for up to 3 apps; Pro is a one-time US$19.99, no subscription.
+**Free for up to 3 apps.** No time limit. No account required.
 
-### 🌐 [gohide.net](https://gohide.net/?utm_source=readme) · ⬇️ [Download](https://gohide.net/en/download?utm_source=readme) · 🛍️ [Microsoft Store](https://apps.microsoft.com/detail/9P8TJW0XK995) · 📖 [Docs](https://gohide.net/en/docs?utm_source=readme) · 💲 [Pricing](https://gohide.net/en/pricing?utm_source=readme)
+**[Download free](https://gohide.net/en/download?utm_source=readme)** · [Microsoft Store](https://apps.microsoft.com/detail/9P8TJW0XK995) · [Latest release](https://github.com/gohide/GoHide/releases/latest) · [Free vs Pro](#free-vs-pro) · [中文官网](https://getgohide.com/zh?utm_source=readme)
 
-</div>
+| Before hiding | After `Ctrl+Alt+H` |
+| :---: | :---: |
+| ![Edge, Notepad and Paint open on a Windows 11 desktop](https://gohide.net/screenshots/compare-proof-en-before.webp) | ![The same desktop with the selected windows hidden and the taskbar still available](https://gohide.net/screenshots/compare-proof-en-after.webp) |
 
-![gohide — pick apps to hide and press one hotkey](https://gohide.net/press/gohide-1-before-hotkey.png)
+## Try it with Notepad
 
-## What it does
+1. Open one Notepad window beside another app. Type a few words.
+2. In gohide, click the **Notepad** row and choose **Manage and hide** below the list. The other app stays visible. Checking **Manage** alone adds the app without hiding it.
+3. Select **Show all** or press `Ctrl+Alt+Shift+H`. Your text is still there. Clear **Manage** to remove Notepad from your list.
 
-Press one global hotkey and the windows, taskbar buttons and tray icons you chose disappear — nothing flashes on screen, nothing lingers in Alt-Tab, no icon left behind. Press it again and everything comes back exactly where it was: same position, same size, same stacking order. Built for focus, screen-sharing, presentations and privacy.
+| Default shortcut | Action |
+| --- | --- |
+| `Ctrl+Alt+H` | Hide all managed apps using each app’s settings |
+| `Ctrl+Alt+Shift+H` | Show all manually hidden apps |
+| `Ctrl+Alt+G` | Bring gohide back |
+| `Ctrl+Alt+Shift+G` | Hide the gohide window |
+| `F1` in gohide | Reopen Quick start |
 
-Most "window hiders" leave a tray icon or a taskbar button behind. gohide removes every trace you choose — and restores it cleanly — even on the current Windows 11 notification area, where older tools quietly stopped working. [How tray hiding works on Windows 11 →](https://gohide.net/en/docs/tray-hiding-win11?utm_source=readme)
+To toggle one app with the same keys, right-click it and choose **Set shortcut…**. [Customize shortcuts](https://gohide.net/en/docs/hotkeys?utm_source=readme)
 
-![After Ctrl+Alt+H — windows, taskbar buttons and tray icons gone](https://gohide.net/press/gohide-2-after-hotkey.png)
+**Still missing a window?** Open **Hidden**. **Show all** leaves Pro auto-hide rules active. In **Settings → Auto-hide rules**, edit or remove every rule that matches the window. [Recovery guide](https://gohide.net/en/docs/troubleshooting?utm_source=readme#recover)
 
-## Keep notes visible during a recording or screen share
+## Choose what happens when you hide an app
 
-**Ghost Mode in gohide Pro** keeps selected app windows visible and usable on your desktop while excluding their contents from supported recordings, streams and screen shares.
+By default, new windows from hidden apps stay hidden too. Right-click an app and open **App options** to customize it.
 
-In **Settings → Ghost Mode**, add your notes app, enable protection and make a short test recording or check what a participant sees. In our Windows 11 test with OBS Windows Graphics Capture, we kept editing Notepad while the saved recording showed Calculator and File Explorer. Notepad appeared in the recording again after we turned protection off. [See the OBS test and setup steps](https://gohide.net/en/docs/hide-windows-while-streaming?utm_source=readme).
+- **Quiet a chat app.** Choose **Keep running with sound muted** to keep receiving messages silently.
+- **Hide just a tray icon.** Leave the window visible and hide the icon beside the clock. [Tray support](https://gohide.net/en/docs/hide-tray-icons-windows-11?utm_source=readme) varies by app and Windows version. Pinned taskbar shortcuts can remain visible.
+- **Group a game with its launcher.** Select both under **Linked programs** to hide and restore them together. Use **Keep running** for downloads. Pausing a process in Pro can interrupt downloads, calls or saves.
 
-Ghost Mode can also hide the running taskbar button and tray icon while the app stays open. [See the Everything test](https://gohide.net/en/guides/everything-taskbar-tray-test?utm_source=readme).
+## Keep notes out of a recording or screen share
 
-## Features
+On a single monitor, you can read your script while viewers see the demo behind it. This requires Windows 11 or Windows 10 version 2004 or later and a supported capture method.
 
-- **Hide windows & taskbar buttons** — remove an app's windows and its taskbar button in one move; nothing lingers in Alt-Tab.
-- **Hide system-tray icons** — the part most tools get wrong. Works on current Windows 11 builds.
-- **Global hotkeys** — one hotkey hides everything at once, one restores everything; per-app hide/show hotkeys and a lock-screen hotkey too.
-- **Restore in place** — everything returns exactly where it was; nothing gets stranded.
-- **Mute or suspend while hidden** — silence a hidden app, or pause its process so a background game stops using CPU/GPU (suspend is Pro).
-- **Ghost Mode** (Pro) — keep selected windows usable while excluding their contents from supported captures.
-- **Privacy cover screen** (Pro) — the moment you hide everything, a cover image or a cover-story app drops over the desktop.
-- **Hot corners & mouse triggers** (Pro) — hide all by flicking the mouse into a corner or pressing a side button.
-- **Dynamic rules** (Pro) — auto-hide apps by window title or class instead of picking each one.
-- **PIN lock** (Pro) — nobody at your desk can change your rules or reveal hidden apps.
-- **Auto-hide when you step away** (Pro) — everything hides after 1–15 minutes idle.
-- **Hide chosen apps at Windows startup** (Pro) — tray icons included.
-- **Start with Windows, elevated** — via a Task Scheduler task, no UAC prompt on every boot.
-- **Six languages** — English, 简体中文, Deutsch, Français, 日本語, 한국어; follows your Windows language or keeps the one you pick.
-- **Light and private** — no account, no telemetry, works fully offline.
+- **Free** — In **Settings → Ghost Mode**, choose **Open protected notes (free)**. Hiding the window keeps your draft for the session. Closing it clears the text.
+- **Pro** — Add an app such as Notepad to **Ghost Mode**, turn it on and check the app’s status. You can also [hide its taskbar button and tray icon](https://gohide.net/en/guides/everything-taskbar-tray-test?utm_source=readme) while you type.
 
-## Download
+[Watch the 30-second OBS test](https://gohide.net/en/docs/hide-windows-while-streaming?utm_source=readme#demo). On Windows 11 with Windows Graphics Capture, we edited Notepad while the recording showed Calculator and File Explorer. Turning Ghost Mode off brought Notepad back into the recording.
 
-- **Website:** [gohide.net/en/download](https://gohide.net/en/download?utm_source=readme) — installer or portable zip.
-- **Microsoft Store:** [apps.microsoft.com/detail/9P8TJW0XK995](https://apps.microsoft.com/detail/9P8TJW0XK995) — Microsoft-signed, auto-updates.
-- **winget:** `winget install gohide.gohide`
-- **This repo:** [Releases](https://github.com/gohide/GoHide/releases/latest) — the same installer the website serves.
+**Before going live**, use **Presentation check**. Review a test recording or join from a second device. Confirm that viewers see the demo without notes or black gaps. Check notifications and audio separately. Repeat after switching sources.
 
-The direct-download installer is not code-signed yet — if Windows shows a SmartScreen or publisher warning, see [why that happens and how to proceed safely](https://gohide.net/en/download/windows-warnings?utm_source=readme). The Store build is signed by Microsoft and has no such warning.
+In Pro, the **Ghost shortcuts** bar can alert you to window changes and switch OBS to a fallback scene. [Set up Ghost Mode and check compatibility](https://gohide.net/en/docs/ghost-mode?utm_source=readme)
 
 ## Free vs Pro
 
-| | Free | Pro (one-time purchase) |
-|---|---|---|
-| Hide windows, taskbar buttons & tray icons | ✅ up to 3 apps | ✅ unlimited |
-| Global, per-app & lock-screen hotkeys, restore-all, mute on hide | ✅ | ✅ |
-| Suspend hidden processes (save CPU/GPU) | — | ✅ |
-| Ghost Mode for supported captures | — | ✅ |
-| Privacy cover screen | — | ✅ |
-| Hot corners & mouse triggers | — | ✅ |
-| Dynamic auto-hide rules (by title/class) | — | ✅ |
-| PIN lock for settings | — | ✅ |
-| Remembered across restarts | your apps, global hotkeys & language | every setting |
-| Price | free forever | US$19.99 one-time |
-| Subscription or renewal fees | never | never |
+| Feature | Free | Pro |
+| --- | --- | --- |
+| Managed apps | Up to 3 | Unlimited |
+| Hide windows, taskbar buttons and supported tray icons | Yes | Yes |
+| Mute on hide, global shortcuts and Lock Windows | Yes | Yes |
+| Per-app shortcuts | Until you exit gohide | Saved across restarts |
+| Capture protection | Built-in notes window | Built-in notes, gohide and compatible apps |
+| [Auto-hide rules](https://gohide.net/en/docs/dynamic-selection?utm_source=readme) by program, window title or class | — | Yes |
+| Start at sign-in, hot corners, mouse buttons and idle triggers | — | Yes |
+| Pause processes, show a privacy cover or require a PIN for Settings | — | Yes |
 
-No account, no trial nags — the free tier is free forever. Details: [gohide.net/en/pricing](https://gohide.net/en/pricing?utm_source=readme)
+Free remembers managed apps, hide and mute choices, global shortcuts and language. [Pro](https://gohide.net/en/pricing?utm_source=readme) is a one-time purchase with updates included. Each website key covers one PC at a time. [Activate an existing license](https://gohide.net/en/docs/activation?utm_source=readme)
 
-## Compared with other boss keys
+## Download
 
-Honest side-by-side pages: [Boss Key (MindGems)](https://gohide.net/en/alternatives/boss-key?utm_source=readme) · [Magic Boss Key](https://gohide.net/en/alternatives/magic-boss-key?utm_source=readme) · [HiddeX](https://gohide.net/en/alternatives/hiddex?utm_source=readme) · [Taskbar Hide](https://gohide.net/en/alternatives/taskbar-hide?utm_source=readme)
+[Download for Windows 10 or 11](https://gohide.net/en/download?utm_source=readme). gohide runs natively on x64 and under x64 emulation on ARM64.
 
-## When another tool fits better
+- **Microsoft Store** offers a Microsoft-signed package and automatic updates.
+- **Installer** and **Portable** include the runtime. For portable builds, extract the entire ZIP and run `gohide.exe`.
+- **Portable Lite** requires the .NET 10 Desktop Runtime for Windows x64.
+- **WinGet** users can run `winget install --id gohide.gohide --exact`.
 
-- You want **every** window, desktop icon and the wallpaper gone at once → a whole-desktop boss key such as Boss Key (MindGems).
-- You only want a tidier notification area long-term → Windows' own **Settings → Personalization → Taskbar → Other system tray icons** is enough.
-- You need to hide from **monitoring software** that an app is running → gohide can't do that.
-- You're not on Windows → gohide is Windows-only.
+On [GitHub Releases](https://github.com/gohide/GoHide/releases), choose the Setup EXE or a portable ZIP under **Assets**. [Check a Windows warning or verify the installer](https://gohide.net/en/download/windows-warnings?utm_source=readme).
 
-## Screenshots & press kit
+[Version 6.8.7](https://github.com/gohide/GoHide/releases/tag/v6.8.7) improves Windows 10 tray stability. On Windows 10 and 11, an icon hidden by several rules returns when the last matching rule releases it.
 
-![gohide settings](https://gohide.net/press/gohide-4-settings.png)
+## Help and languages
 
-Logo, screenshots, a 16-second demo video and copy-ready boilerplate: [gohide.net/press](https://gohide.net/en/press?utm_source=readme)
+Closing the main window keeps gohide running. To quit, right-click its tray icon and choose **Exit**.
 
-## Support
+gohide hides and restores apps locally. The desktop app sends no usage telemetry, window titles or hidden app names. Running processes remain visible in Task Manager. [Privacy and online services](https://gohide.net/en/legal/privacy?utm_source=readme)
 
-- Docs & guides: [gohide.net/en/docs](https://gohide.net/en/docs?utm_source=readme)
-- Email: support@gohide.net
-- 简体中文官网：[getgohide.com](https://getgohide.com/?utm_source=readme)
+[Getting started](https://gohide.net/en/docs/getting-started?utm_source=readme) · [Documentation](https://gohide.net/en/docs?utm_source=readme) · [Compare boss keys](https://gohide.net/en/docs/best-boss-key-apps?utm_source=readme) · [Screenshots and press kit](https://gohide.net/en/press?utm_source=readme) · [support@gohide.net](mailto:support@gohide.net)
+
+**Seven interface languages** · [English](https://gohide.net/en?utm_source=readme) · [简体中文](https://getgohide.com/zh/download?utm_source=readme) · [Deutsch](https://gohide.net/de?utm_source=readme) · [Español](https://gohide.net/es?utm_source=readme) · [Français](https://gohide.net/fr?utm_source=readme) · [日本語](https://gohide.net/ja?utm_source=readme) · [한국어](https://gohide.net/ko?utm_source=readme)
